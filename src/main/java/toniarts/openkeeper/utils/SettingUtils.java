@@ -55,6 +55,10 @@ public final class SettingUtils {
         return settings;
     }
 
+    public void reloadSettings() {
+        loadSettings();
+    }
+
     private void loadSettings() {
 
         // Init the application settings which contain just the conversion & folder data

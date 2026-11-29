@@ -106,6 +106,7 @@ public final class Utils {
 
     private static ResourceBundle bundle;
     private static Boolean windows;
+    private static Boolean mac;
 
     private Utils() {
         // Nope
@@ -125,6 +126,18 @@ public final class Utils {
             windows = getOsName().toLowerCase().startsWith("windows");
         }
         return windows;
+    }
+
+    /**
+     * Is this OS macOS
+     *
+     * @return is macOS
+     */
+    public static boolean isMac() {
+        if (mac == null) {
+            mac = getOsName().toLowerCase().contains("mac");
+        }
+        return mac;
     }
 
     /**

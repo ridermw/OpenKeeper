@@ -43,3 +43,5 @@ local.properties
 
 # gradle stuff #
 /private/
+# Dungeon Keeper II original game assets
+/dk2/
